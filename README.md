@@ -37,6 +37,7 @@ This project uses `DD/MM/YYYY` (example: `18/01/2024`).
 App runs on: http://localhost:8080
 
 ## Run with Docker
+(Docker Desktop installed and running)
 
 - Build the image (from the project root)
 ```
@@ -50,7 +51,7 @@ docker run --rm -p 8080:8080 eskimi-assessment
 App runs on: http://localhost:8080
 
 ### API
-
+(All endpoints are POST and accept JSON bodies)
 ### 1) Days Between
 - POST /days-between
 
